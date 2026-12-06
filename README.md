@@ -11,4 +11,5 @@ One of the challenges was a great reminder to use your EYES and that your initia
 BLUF: use your eyes first, verify potential keys against every available ciphertext, and the readable ASCII can very quickly present itself.
 
 Individual Report: cyberskyline.com/report/G1AG4375F41W
+
 Team Report: cyberskyline.com/report/M2EFR469YGQB
